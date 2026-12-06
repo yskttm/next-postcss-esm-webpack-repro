@@ -3,6 +3,7 @@
   "scripts": {
     "dev": "next dev",
     "build": "next build",
+    "build:webpack": "next build --webpack",
     "start": "next start"
   },
   "dependencies": {
@@ -13,6 +14,7 @@
   "devDependencies": {
     "@types/node": "^22",
     "@types/react": "^19",
+    "postcss-nested": "^9.0.1",
     "typescript": "^5"
   }
 }
